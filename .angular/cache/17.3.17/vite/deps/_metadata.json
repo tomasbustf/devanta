@@ -1,55 +1,55 @@
 {
-  "hash": "0e129510",
-  "configHash": "b56f5d81",
+  "hash": "d8e669e8",
+  "configHash": "1a96315d",
   "lockfileHash": "ef68180b",
-  "browserHash": "8fbea7ab",
+  "browserHash": "7602e68a",
   "optimized": {
     "@angular/common": {
       "src": "../../../../../node_modules/@angular/common/fesm2022/common.mjs",
       "file": "@angular_common.js",
-      "fileHash": "3974e5ce",
+      "fileHash": "0b5619cb",
       "needsInterop": false
     },
     "@angular/core": {
       "src": "../../../../../node_modules/@angular/core/fesm2022/core.mjs",
       "file": "@angular_core.js",
-      "fileHash": "cbf24421",
+      "fileHash": "4ccead58",
       "needsInterop": false
     },
     "@angular/forms": {
       "src": "../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
       "file": "@angular_forms.js",
-      "fileHash": "f6bc783e",
+      "fileHash": "0fb2271d",
       "needsInterop": false
     },
     "@angular/platform-browser": {
       "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
       "file": "@angular_platform-browser.js",
-      "fileHash": "1445eae6",
+      "fileHash": "db89c2a4",
       "needsInterop": false
     },
     "@angular/platform-browser/animations": {
       "src": "../../../../../node_modules/@angular/platform-browser/fesm2022/animations.mjs",
       "file": "@angular_platform-browser_animations.js",
-      "fileHash": "558b1631",
+      "fileHash": "d28d9b2b",
       "needsInterop": false
     },
     "@angular/router": {
       "src": "../../../../../node_modules/@angular/router/fesm2022/router.mjs",
       "file": "@angular_router.js",
-      "fileHash": "edaa109a",
-      "needsInterop": false
-    },
-    "rxjs": {
-      "src": "../../../../../node_modules/rxjs/dist/esm5/index.js",
-      "file": "rxjs.js",
-      "fileHash": "54a8cb1a",
+      "fileHash": "fb33b653",
       "needsInterop": false
     },
     "@emailjs/browser": {
       "src": "../../../../../node_modules/@emailjs/browser/es/index.js",
       "file": "@emailjs_browser.js",
-      "fileHash": "d2e6791f",
+      "fileHash": "eb5dfebf",
+      "needsInterop": false
+    },
+    "rxjs": {
+      "src": "../../../../../node_modules/rxjs/dist/esm5/index.js",
+      "file": "rxjs.js",
+      "fileHash": "7baf9a03",
       "needsInterop": false
     }
   },
